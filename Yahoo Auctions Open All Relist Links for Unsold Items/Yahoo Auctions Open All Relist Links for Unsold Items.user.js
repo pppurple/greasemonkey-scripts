@@ -7,7 +7,7 @@
 // @match        https://auctions.yahoo.co.jp/my/closed*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=yahoo.co.jp
 // @grant        GM_openInTab
-// ==UserScript==
+// ==/UserScript==
 
 (function () {
     'use strict';
